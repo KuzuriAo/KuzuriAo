@@ -6,13 +6,20 @@ I build tools for 3D printing and fix the problems I run into along the way. Mos
 
 ## any2orca
 
-Converts Bambu Studio, Creality Print and Anycubic Slicer Next `.3mf` projects for the Snapmaker U1, keeping the creator's settings, painted colors and every filament slot. It runs **entirely on your own machine**: your file is never uploaded.
+Converts Bambu Studio, Creality Print, Anycubic Slicer Next, ElegooSlicer, Flash Studio, QIDI Studio and PrusaSlicer `.3mf` projects for the Snapmaker U1, keeping the creator's settings, painted colors and every filament slot. It runs **entirely on your own machine**: your file is never uploaded.
 
 - **Web app:** [any2orca.com](https://any2orca.com), drag and drop, nothing to install
 - **CLI and library:** [any2orca](https://github.com/KuzuriAo/any2orca) (`npx any2orca convert model.3mf`), MIT licensed, for batches, scripting and your own code
 - **Presets and diffs:** apply your own print settings to other people's models, or see exactly what a creator changed from Snapmaker's stock profile
 
 It replaces bambu2orca / b2o.
+
+## any2u1
+
+A browser extension built on any2orca. Download a 3MF from any site the way you always do, and it offers to convert it for the U1, on your device, with nothing uploaded.
+
+- **Install:** [Chrome Web Store](https://chromewebstore.google.com/detail/any2u1-3mf-to-snapmaker-u/bjjicgfpooegokebfimgbkabinlbhidk) (Chrome and Brave) · [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/any2u1-3mf-to-snapmaker-/cfninckbfcdecfaogpaiifjhmpkghgfi) · [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/any2u1/)
+- **Source:** [any2u1](https://github.com/KuzuriAo/any2u1)
 
 ## Snapmaker U1 contributions
 
@@ -32,9 +39,14 @@ All of them were tested on a U1 with the same collision test file, which is atta
 
 The clearance check depended on the order objects were listed in, flagged material below the gantry rod as a collision, and measured objects without the raft under them.
 
-- [Snapmaker Orca #630](https://github.com/Snapmaker/OrcaSlicer/pull/630) and [#793](https://github.com/Snapmaker/OrcaSlicer/pull/793), also merged into a Snapmaker developer's dev branch ([#10](https://github.com/zackaree-shen/OrcaSlicer/pull/10))
+- [Snapmaker Orca #630](https://github.com/Snapmaker/OrcaSlicer/pull/630) and [#793](https://github.com/Snapmaker/OrcaSlicer/pull/793), also merged into a Snapmaker developer's dev branch ([#10](https://github.com/zackaree-shen/OrcaSlicer/pull/10)), and [#1148](https://github.com/Snapmaker/OrcaSlicer/pull/1148), which checks the part above the rod against the rod's full reach
 - Upstream, all merged: [OrcaSlicer #14987](https://github.com/OrcaSlicer/OrcaSlicer/pull/14987), [#15544](https://github.com/OrcaSlicer/OrcaSlicer/pull/15544), [#17217](https://github.com/OrcaSlicer/OrcaSlicer/pull/17217), [#17235](https://github.com/OrcaSlicer/OrcaSlicer/pull/17235) and [#17445](https://github.com/OrcaSlicer/OrcaSlicer/pull/17445)
 - U1 profile, with the rod height and distance taken from Snapmaker's CAD values: [OrcaSlicer #17276](https://github.com/OrcaSlicer/OrcaSlicer/pull/17276) (merged) · [snapmaker-profiles #3](https://github.com/Snapmaker/snapmaker-profiles/pull/3) and [#4](https://github.com/Snapmaker/snapmaker-profiles/pull/4)
+
+### Multi-color and imported projects
+
+- Filament 17 and up didn't print on layers it shared with a lower-numbered filament: [Snapmaker Orca #1208](https://github.com/Snapmaker/OrcaSlicer/pull/1208)
+- Text on rotated copies of an object in Bambu Studio projects floated off the copy: [Snapmaker Orca #1280](https://github.com/Snapmaker/OrcaSlicer/pull/1280) · [OrcaSlicer #17942](https://github.com/OrcaSlicer/OrcaSlicer/pull/17942)
 
 ### macOS and opening projects
 
