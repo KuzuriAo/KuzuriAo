@@ -46,7 +46,7 @@ The clearance check depended on the order objects were listed in, flagged materi
 ### Multi-color and imported projects
 
 - Filament 17 and up didn't print on layers it shared with a lower-numbered filament: [Snapmaker Orca #1208](https://github.com/Snapmaker/OrcaSlicer/pull/1208)
-- Text on rotated copies of an object in Bambu Studio projects floated off the copy: [Snapmaker Orca #1280](https://github.com/Snapmaker/OrcaSlicer/pull/1280) · [OrcaSlicer #17942](https://github.com/OrcaSlicer/OrcaSlicer/pull/17942)
+- Text on rotated copies of an object in Bambu Studio projects floated off the copy: [Snapmaker Orca #1280](https://github.com/Snapmaker/OrcaSlicer/pull/1280) · [OrcaSlicer #17942](https://github.com/OrcaSlicer/OrcaSlicer/pull/17942) (merged)
 
 ### macOS and opening projects
 
