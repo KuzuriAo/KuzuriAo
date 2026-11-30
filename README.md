@@ -54,4 +54,4 @@ The clearance check depended on the order objects were listed in, flagged materi
 - The Home page stopped rendering in builds from `main`; I traced it to the macOS SDK the app was built with: [Snapmaker Orca #853](https://github.com/Snapmaker/OrcaSlicer/issues/853)
 - Projects opened from a link now open as projects, with their settings: [Snapmaker Orca #856](https://github.com/Snapmaker/OrcaSlicer/pull/856) · [OrcaSlicer #15652](https://github.com/OrcaSlicer/OrcaSlicer/pull/15652)
 - `orcaslicer://` links were ignored when OrcaSlicer wasn't already running: reproduction and log analysis in [OrcaSlicer #14602](https://github.com/OrcaSlicer/OrcaSlicer/issues/14602), fixed upstream in [#16769](https://github.com/OrcaSlicer/OrcaSlicer/pull/16769)
-- The command line no longer rejects every project file: [Snapmaker Orca #839](https://github.com/Snapmaker/OrcaSlicer/pull/839)
+- The command line no longer rejects every project file: [Snapmaker Orca #839](https://github.com/Snapmaker/OrcaSlicer/pull/839) (fixed in Snapmaker Orca 2.4.2, credited in the release notes)
